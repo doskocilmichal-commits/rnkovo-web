@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Request a Quote | RN KOVO Letohrad</title>
+  <meta name="description" content="Send your drawing or describe your project. Get a price quote within 24 hours. We accept DXF, STEP, DWG, IGES, PDF.">
+  <link rel="canonical" href="https://rnkovo.cz/en/quote/">
+  <link rel="alternate" hreflang="cs" href="https://rnkovo.cz/poptavka/">
+  <link rel="alternate" hreflang="en" href="https://rnkovo.cz/en/quote/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/main.css">
+</head>
+<body>
+
+  <div id="header"></div>
+
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <div class="container">
+      <ol class="breadcrumb-list">
+        <li><a href="../index.html">Home</a><span class="breadcrumb-sep">›</span></li>
+        <li>Request a Quote</li>
+      </ol>
+    </div>
+  </nav>
+
+  <div class="page-hero">
+    <div class="container page-hero-content">
+      <span class="section-label">Contact</span>
+      <h1>Request a Quote</h1>
+      <p>Send your drawing or describe what you need. We will respond within 24 hours with a price quote.</p>
+    </div>
+  </div>
+
+  <section>
+    <div class="container">
+      <div style="display:grid;grid-template-columns:1fr;gap:3rem;" class="rfq-layout">
+
+        <!-- FORM -->
+        <div class="rfq-wrap">
+          <div class="notice notice-success" style="margin-bottom:1.5rem;">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0;margin-top:1px;"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            <span>We respond within 24 hours. We accept drawings in DXF, STEP, DWG, IGES and PDF (max. 20 MB).</span>
+          </div>
+
+          <form class="rfq-form" id="rfq-main" data-redirect="../thank-you/index.html" novalidate>
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="name">Full name <span class="required">*</span></label>
+                <input type="text" id="name" name="name" class="form-control" placeholder="John Smith" required autocomplete="name">
+              </div>
+              <div class="form-group">
+                <label for="email">Email <span class="required">*</span></label>
+                <input type="email" id="email" name="email" class="form-control" placeholder="john@company.com" required autocomplete="email">
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone <span class="required">*</span></label>
+                <input type="tel" id="phone" name="phone" class="form-control" placeholder="+420 / +49 / +43 ..." required autocomplete="tel">
+              </div>
+              <div class="form-group">
+                <label for="company">Company</label>
+                <input type="text" id="company" name="company" class="form-control" placeholder="Company name (optional)" autocomplete="organization">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="description">Project description / requirements <span class="required">*</span></label>
+              <textarea id="description" name="description" class="form-control" rows="5" placeholder="Describe what you need: material, dimensions, quantity, deadline..." required></textarea>
+            </div>
+
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="material">Material</label>
+                <select id="material" name="material" class="form-control">
+                  <option value="">— select material —</option>
+                  <option value="steel">Structural steel</option>
+                  <option value="stainless-304">Stainless steel AISI 304</option>
+                  <option value="stainless-316">Stainless steel AISI 316</option>
+                  <option value="aluminium">Aluminium</option>
+                  <option value="galvanised">Galvanised sheet</option>
+                  <option value="other">Other / not sure</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="quantity">Approximate quantity</label>
+                <input type="text" id="quantity" name="quantity" class="form-control" placeholder="e.g. 10 pcs / 1 piece / series 200 pcs">
+              </div>
+            </div>
+
+            <!-- UPLOAD -->
+            <div class="form-group">
+              <label>Attachment: drawing or documentation</label>
+              <div class="upload-area">
+                <input type="file" id="attachment" name="attachment" accept=".dxf,.step,.stp,.dwg,.iges,.igs,.pdf" aria-label="Upload drawing">
+                <div class="upload-area-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+                </div>
+                <p>Drag &amp; drop a file here or click to browse</p>
+                <span class="upload-filename">DXF, STEP, DWG, IGES, PDF · max. 20 MB</span>
+              </div>
+            </div>
+
+            <div class="form-check">
+              <input type="checkbox" id="gdpr" name="gdpr" required>
+              <label for="gdpr">
+                I consent to the processing of my personal data for the purpose of responding to my enquiry in accordance with the
+                <a href="../../zasady-zpracovani-osobnich-udaju/index.html" target="_blank" rel="noopener">Privacy Policy</a>. <span class="required">*</span>
+              </label>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-lg" style="width:100%;justify-content:center;">Submit enquiry</button>
+          </form>
+
+          <div class="form-success">
+            <h3>Enquiry submitted!</h3>
+            <p>Thank you. We will get back to you within 24 hours at the email address or phone number you provided.</p>
+          </div>
+        </div>
+
+        <!-- SIDEBAR -->
+        <aside>
+          <h3 style="margin-bottom:1.5rem;">Why choose us?</h3>
+          <div style="display:flex;flex-direction:column;gap:1rem;">
+            <div class="pillar-card">
+              <h4>Reply within 24h</h4>
+              <p>We handle every enquiry within one business day. No waiting for weeks.</p>
+            </div>
+            <div class="pillar-card">
+              <h4>TRUMPF Technology</h4>
+              <p>Laser cutting and bending on modern CNC machinery with accuracy ±0.1 mm.</p>
+            </div>
+            <div class="pillar-card">
+              <h4>All file formats accepted</h4>
+              <p>DXF, STEP, DWG, IGES and PDF. We work directly with your documentation.</p>
+            </div>
+            <div class="pillar-card">
+              <h4>Single piece to series</h4>
+              <p>No minimum order quantity. Prototypes and series production of hundreds of pieces.</p>
+            </div>
+          </div>
+
+          <hr class="divider">
+          <h4 style="margin-bottom:1rem;">Or contact us directly</h4>
+          <p><strong>Phone:</strong> <a href="tel:+420724806344" style="color:var(--primary);">+420 724 806 344</a></p>
+          <p><strong>Email:</strong> <a href="mailto:info@rnkovo.cz" style="color:var(--primary);">info@rnkovo.cz</a></p>
+          <p style="color:var(--text-muted);font-size:0.9rem;">Facility: Taušlova 1053, 561 51 Letohrad, Czech Republic</p>
+        </aside>
+
+      </div>
+    </div>
+  </section>
+
+  <div id="footer"></div>
+
+  <style>
+    @media (min-width: 1024px) {
+      .rfq-layout { grid-template-columns: 2fr 1fr !important; }
+    }
+  </style>
+
+  <script src="../../assets/js/components.js"></script>
+  <script src="../../assets/js/main.js"></script>
+</body>
+</html>

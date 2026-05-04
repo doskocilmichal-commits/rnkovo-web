@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Poptávka výroby | RN KOVO Letohrad</title>
+  <meta name="description" content="Pošlete výkres nebo popište projekt. Dostanete cenovou nabídku do 24 hodin. Akceptujeme DXF, STEP, DWG, IGES, PDF.">
+  <link rel="canonical" href="https://rnkovo.cz/poptavka/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/main.css">
+</head>
+<body>
+
+  <div id="header"></div>
+
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <div class="container">
+      <ol class="breadcrumb-list">
+        <li><a href="../index.html">Domů</a><span class="breadcrumb-sep">›</span></li>
+        <li>Poptávka</li>
+      </ol>
+    </div>
+  </nav>
+
+  <div class="page-hero">
+    <div class="container page-hero-content">
+      <span class="section-label">Kontakt</span>
+      <h1>Poptávkový formulář</h1>
+      <p>Pošlete výkres nebo popište, co potřebujete vyrobit. Odpovíme do 24 hodin s cenovou nabídkou.</p>
+    </div>
+  </div>
+
+  <section>
+    <div class="container">
+      <div style="display:grid;grid-template-columns:1fr;gap:3rem;" class="rfq-layout">
+
+        <!-- FORMULÁŘ -->
+        <div class="rfq-wrap">
+          <div class="notice notice-success" style="margin-bottom:1.5rem;">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0;margin-top:1px;"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            <span>Odpovíme do 24 hodin. Přijímáme výkresy DXF, STEP, DWG, IGES i PDF (max. 20 MB).</span>
+          </div>
+
+          <form class="rfq-form" id="rfq-main" data-redirect="../dekujeme/index.html" novalidate>
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="name">Jméno a příjmení <span class="required">*</span></label>
+                <input type="text" id="name" name="name" class="form-control" placeholder="Jan Novák" required autocomplete="name">
+              </div>
+              <div class="form-group">
+                <label for="email">E-mail <span class="required">*</span></label>
+                <input type="email" id="email" name="email" class="form-control" placeholder="jan@firma.cz" required autocomplete="email">
+              </div>
+              <div class="form-group">
+                <label for="phone">Telefon <span class="required">*</span></label>
+                <input type="tel" id="phone" name="phone" class="form-control" placeholder="+420 ..." required autocomplete="tel">
+              </div>
+              <div class="form-group">
+                <label for="company">Firma</label>
+                <input type="text" id="company" name="company" class="form-control" placeholder="Název firmy (nepovinné)" autocomplete="organization">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="description">Popis poptávky / výroby <span class="required">*</span></label>
+              <textarea id="description" name="description" class="form-control" rows="5" placeholder="Popište, co potřebujete vyrobit: materiál, rozměry, množství, termín..." required></textarea>
+            </div>
+
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="material">Materiál</label>
+                <select id="material" name="material" class="form-control">
+                  <option value="">— vyberte materiál —</option>
+                  <option value="ocel">Ocel (konstrukční)</option>
+                  <option value="nerez-304">Nerezová ocel AISI 304</option>
+                  <option value="nerez-316">Nerezová ocel AISI 316</option>
+                  <option value="hlinik">Hliník</option>
+                  <option value="pozink">Pozinkovaný plech</option>
+                  <option value="jiny">Jiný / nevím</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="quantity">Přibližné množství</label>
+                <input type="text" id="quantity" name="quantity" class="form-control" placeholder="např. 10 ks / 1 kus / série 200 ks">
+              </div>
+            </div>
+
+            <!-- UPLOAD -->
+            <div class="form-group">
+              <label>Příloha: výkres nebo dokumentace</label>
+              <div class="upload-area">
+                <input type="file" id="attachment" name="attachment" accept=".dxf,.step,.stp,.dwg,.iges,.igs,.pdf" aria-label="Nahrát výkres">
+                <div class="upload-area-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+                </div>
+                <p>Přetáhněte soubor sem nebo klikněte pro výběr</p>
+                <span class="upload-filename">DXF, STEP, DWG, IGES, PDF · max. 20 MB</span>
+              </div>
+            </div>
+
+            <div class="form-check">
+              <input type="checkbox" id="gdpr" name="gdpr" required>
+              <label for="gdpr">
+                Souhlasím se zpracováním osobních údajů za účelem zodpovězení mé poptávky dle
+                <a href="../zasady-zpracovani-osobnich-udaju/index.html" target="_blank" rel="noopener">Zásad ochrany osobních údajů</a>. <span class="required">*</span>
+              </label>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-lg" style="width:100%;justify-content:center;">Odeslat poptávku</button>
+          </form>
+
+          <div class="form-success">
+            <h3>Poptávka odeslána!</h3>
+            <p>Děkujeme. Ozveme se vám do 24 hodin na zadaný e-mail nebo telefon.</p>
+          </div>
+        </div>
+
+        <!-- SIDEBAR INFO -->
+        <aside>
+          <h3 style="margin-bottom:1.5rem;">Proč nás oslovit?</h3>
+          <div style="display:flex;flex-direction:column;gap:1rem;">
+            <div class="pillar-card">
+              <h4>Odpověď do 24 h</h4>
+              <p>Každou poptávku vyřídíme do jednoho pracovního dne. Žádné čekání týdny.</p>
+            </div>
+            <div class="pillar-card">
+              <h4>Technologie TRUMPF</h4>
+              <p>Laserové pálení a ohraňování na moderní CNC technice s přesností ±0,1 mm.</p>
+            </div>
+            <div class="pillar-card">
+              <h4>Přijímáme všechny formáty</h4>
+              <p>DXF, STEP, DWG, IGES i PDF. Pracujeme přímo s vaší dokumentací.</p>
+            </div>
+            <div class="pillar-card">
+              <h4>Od kusu po sérii</h4>
+              <p>Žádné minimální množství. Prototypy i sériová výroba stovek kusů.</p>
+            </div>
+          </div>
+
+          <hr class="divider">
+          <h4 style="margin-bottom:1rem;">Nebo nás kontaktujte přímo</h4>
+          <p><strong>Telefon:</strong> <a href="tel:+420724806344" style="color:var(--primary);">+420 724 806 344</a></p>
+          <p><strong>E-mail:</strong> <a href="mailto:info@rnkovo.cz" style="color:var(--primary);">info@rnkovo.cz</a></p>
+          <p style="color:var(--text-muted);font-size:0.9rem;">Provozovna: Taušlova 1053, 561 51 Letohrad</p>
+        </aside>
+
+      </div>
+    </div>
+  </section>
+
+  <div id="footer"></div>
+
+  <style>
+    @media (min-width: 1024px) {
+      .rfq-layout { grid-template-columns: 2fr 1fr !important; }
+    }
+  </style>
+
+  <script src="../assets/js/components.js"></script>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

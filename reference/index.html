@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reference – realizované zakázky | RN KOVO Letohrad</title>
+  <meta name="description" content="Galerie realizovaných zakázek RN KOVO – svařence a výrobky z plechu pro automotive, potravinářství, farmacii a další odvětví.">
+  <link rel="canonical" href="https://rnkovo.cz/reference/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/main.css">
+  <style>
+    .filter-bar { display:flex; flex-wrap:wrap; gap:0.5rem; margin-bottom:2rem; }
+    .filter-btn {
+      padding:0.5rem 1rem; border-radius:var(--radius); font-size:0.875rem; font-weight:600;
+      border:1.5px solid var(--border); background:var(--white); color:var(--text-muted);
+      cursor:pointer; transition:all var(--transition);
+    }
+    .filter-btn:hover, .filter-btn.active {
+      border-color:var(--primary); color:var(--primary); background:var(--primary-light);
+    }
+  </style>
+</head>
+<body>
+
+  <div id="header"></div>
+
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <div class="container">
+      <ol class="breadcrumb-list">
+        <li><a href="../index.html">Domů</a><span class="breadcrumb-sep">›</span></li>
+        <li>Reference</li>
+      </ol>
+    </div>
+  </nav>
+
+  <div class="page-hero">
+    <div class="page-hero-bg">
+      <img src="../foto-web/RN-kovo-signovani-1000x630.jpg" alt="Výroba v RN KOVO">
+    </div>
+    <div class="container page-hero-content">
+      <span class="section-label">Realizované zakázky</span>
+      <h1>Naše reference</h1>
+      <p>Reálné projekty pro reálné zákazníky. Prototypy i série stovek kusů z nerezu, oceli a hliníku.</p>
+    </div>
+  </div>
+
+  <section>
+    <div class="container">
+
+      <!-- FILTRY -->
+      <div class="filter-bar" role="group" aria-label="Filtr odvětví">
+        <button class="filter-btn active" data-filter="vse">Vše</button>
+        <button class="filter-btn" data-filter="automotive">Automotive</button>
+        <button class="filter-btn" data-filter="potravinarstvi">Potravinářství</button>
+        <button class="filter-btn" data-filter="farmacie">Farmacie</button>
+        <button class="filter-btn" data-filter="energetika">Energetika</button>
+        <button class="filter-btn" data-filter="stavebnictvi">Stavebnictví</button>
+      </div>
+
+      <div class="grid-3">
+
+        <div class="case-card" data-category="automotive">
+          <div class="case-card-image">
+            <img src="../AI-foto-web/rnkovo_20260504_194848/ai01_ilustrace_automotive_dily_001_derived_16x9.png" alt="Výroba dílů pro automotive">
+          </div>
+          <div class="case-card-body">
+            <div class="case-card-tags">
+              <span class="tag">Automotive</span>
+              <span class="tag-grey">Laser + ohyb + TIG</span>
+              <span class="tag-grey">Ocel + nerez</span>
+            </div>
+            <h3>Nosiče a držáky pro automobilový průmysl</h3>
+            <p>Sériová výroba ocelových a nerezových nosičů a konzol. Přesné tolerance ±0,1 mm, série 200–500 ks / dávka. Materiál: S355, AISI 304.</p>
+          </div>
+        </div>
+
+        <div class="case-card" data-category="potravinarstvi">
+          <div class="case-card-image">
+            <img src="../AI-foto-web/rnkovo_20260504_195029/ai02_ilustrace_potravinari_nerez_001_derived_16x9.png" alt="Nerezové komponenty potravinářství">
+          </div>
+          <div class="case-card-body">
+            <div class="case-card-tags">
+              <span class="tag">Potravinářství</span>
+              <span class="tag-grey">TIG svařování</span>
+              <span class="tag-grey">Nerez AISI 304</span>
+            </div>
+            <h3>Nerezové komponenty pro potravinářskou linku</h3>
+            <p>Výroba nerezových výpalků, ohybů a svařenců pro hygienicky náročná potravinářská zařízení. Povrch tryskán balotinou.</p>
+          </div>
+        </div>
+
+        <div class="case-card" data-category="farmacie">
+          <div class="case-card-image">
+            <img src="../AI-foto-web/rnkovo_20260504_195105/ai03_ilustrace_farmaceuticky_dil_001_derived_16x9.png" alt="Farmaceutické nerezové díly">
+          </div>
+          <div class="case-card-body">
+            <div class="case-card-tags">
+              <span class="tag">Farmacie</span>
+              <span class="tag-grey">Laser + TIG + Tryskání</span>
+              <span class="tag-grey">Nerez AISI 316</span>
+            </div>
+            <h3>Přesné díly pro farmaceutické zařízení</h3>
+            <p>Kusová a malosériová výroba přesných nerezových dílů AISI 316L s povrchovou úpravou tryskáním balotinou. Série 50–200 ks.</p>
+          </div>
+        </div>
+
+        <div class="case-card" data-category="energetika">
+          <div class="case-card-image">
+            <img src="../AI-foto-web/rnkovo_20260504_195141/ai04_ilustrace_energetika_ocelove_001_derived_16x9.png" alt="Ocelové díly pro energetiku">
+          </div>
+          <div class="case-card-body">
+            <div class="case-card-tags">
+              <span class="tag">Energetika</span>
+              <span class="tag-grey">MIG/MAG</span>
+              <span class="tag-grey">Ocel S355</span>
+            </div>
+            <h3>Ocelové svařované konstrukce pro energetiku</h3>
+            <p>Výroba nosných ocelových svařenců a kotevních prvků pro energetická zařízení. Materiál S355, svařování MIG/MAG.</p>
+          </div>
+        </div>
+
+        <div class="case-card" data-category="potravinarstvi stavebnictvi">
+          <div class="case-card-image">
+            <img src="../foto-web/RN-kovo-zamecnicke-prace-1000x630.jpg" alt="Zámečnické a svářečské práce">
+          </div>
+          <div class="case-card-body">
+            <div class="case-card-tags">
+              <span class="tag">Gastro / Stavba</span>
+              <span class="tag-grey">TIG</span>
+              <span class="tag-grey">Nerez AISI 304</span>
+            </div>
+            <h3>Nerezové gastro vybavení a pracovní stoly</h3>
+            <p>Zakázková výroba nerezových pracovních stolů, polic a gastro boxů. Hygienické provedení, TIG svary broušené na zrcadlo.</p>
+          </div>
+        </div>
+
+        <div class="case-card" data-category="automotive stavebnictvi">
+          <div class="case-card-image">
+            <img src="../foto-web/RN-kovo-signovani-1000x630.jpg" alt="Zakázková kovovýroba">
+          </div>
+          <div class="case-card-body">
+            <div class="case-card-tags">
+              <span class="tag">Strojírenství</span>
+              <span class="tag-grey">Laser + ohyb + MIG</span>
+              <span class="tag-grey">Ocel</span>
+            </div>
+            <h3>Zakázková kovovýroba: komplexní svařovaná sestava</h3>
+            <p>Výroba komplexní svařované sestavy kombinující laserové pálení, ohraňování a MIG svařování. Materiál S235, 120 ks / kvartál.</p>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="text-center mt-4" style="padding:1.5rem;background:var(--bg-light);border-radius:var(--radius-lg);border:1px solid var(--border);">
+        <h3 style="margin-bottom:0.5rem;">Máte podobný projekt?</h3>
+        <p style="color:var(--text-muted);margin-bottom:1.5rem;">Pošlete výkres nebo popis a do 24 hodin dostanete cenovou nabídku.</p>
+        <a href="../poptavka/index.html" class="btn btn-primary">Poptávka výroby</a>
+      </div>
+
+    </div>
+  </section>
+
+  <div id="footer"></div>
+  <script src="../assets/js/components.js"></script>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>
